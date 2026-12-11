@@ -1,0 +1,79 @@
+:root {
+    font-family: system-ui, sans-serif;
+    background: #f0f5f1;
+    color: #172820;
+}
+
+body { margin: 0; }
+
+main {
+    max-width: 62rem;
+    margin: 2rem auto;
+    padding: clamp(1rem, 4vw, 2rem);
+    background: white;
+    border-radius: 1rem;
+}
+
+header, .acciones {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+header { justify-content: space-between; }
+
+a { color: #00633e; }
+
+.tabla { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: .8rem;
+    text-align: left;
+    border-bottom: 1px solid #dfe9e2;
+}
+
+th { background: #e6f3eb; }
+
+button, .boton {
+    display: inline-block;
+    border: 0;
+    border-radius: .45rem;
+    padding: .55rem .85rem;
+    background: #00633e;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.eliminar { background: #a12028; }
+
+.formulario { max-width: 32rem; }
+
+.formulario form, label {
+    display: grid;
+    gap: .45rem;
+}
+
+.formulario form { gap: 1rem; }
+
+.formulario button { justify-self: start; }
+
+input {
+    font: inherit;
+    padding: .55rem;
+    border: 1px solid #708478;
+    border-radius: .4rem;
+}
+
+.error { color: #a12028; }
+
+@media (max-width: 66rem) {
+    main { margin: 1rem; }
+}
